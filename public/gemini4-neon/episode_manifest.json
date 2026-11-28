@@ -1,0 +1,4247 @@
+{
+  "model": "gemini-4-neon-high",
+  "episode_count": 112,
+  "video_count": 112,
+  "episodes": [
+    {
+      "suite": "robolab_long",
+      "task": "comp_ordered_bin_4",
+      "episode": 0,
+      "success": false,
+      "subgoals_done": 2,
+      "subgoals": 4,
+      "steps": 2700,
+      "video": "videos/robolab_long__comp_ordered_bin_4__layout00__Gemini4-Neon__FAILURE__2700steps.mp4",
+      "video_sha256": "e1e2c8418cfa583852712d4ca43234e8964f2b5f1becc05442d38b509e126fc7",
+      "native_log": "native_results/robolab_long/comp_ordered_bin_4/layout00/episode_log.yaml",
+      "native_log_sha256": "a409bd0b53c101f0914d06697bd4b44caa3f7513247b7c5bd3e1974ae0fb63d0",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_relay_3",
+      "episode": 0,
+      "success": false,
+      "subgoals_done": 4,
+      "subgoals": 6,
+      "steps": 2700,
+      "video": "videos/robolab_long__comp_relay_3__layout00__Gemini4-Neon__FAILURE__2700steps.mp4",
+      "video_sha256": "1e81b8bec83bab15628e6c93a2d7ace7da70be4f90fb00312cc76b6e9a425bac",
+      "native_log": "native_results/robolab_long/comp_relay_3/layout00/episode_log.yaml",
+      "native_log_sha256": "4201bad2c035c05d76b939a90e338cb979516269d2413949cde348be6b831aa5",
+      "derived_goal_objects": [
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_route_10",
+      "episode": 0,
+      "success": false,
+      "subgoals_done": 1,
+      "subgoals": 10,
+      "steps": 4950,
+      "video": "videos/robolab_long__comp_route_10__layout00__Gemini4-Neon__FAILURE__4950steps.mp4",
+      "video_sha256": "62a7702cbaebd1e72c75ace385b8ccc609a42cc1876c617b701aaaefe5d93177",
+      "native_log": "native_results/robolab_long/comp_route_10/layout00/episode_log.yaml",
+      "native_log_sha256": "2a93e390af388df9b4fbbfa0a16c6a916f0c8ffc8c6b138dcd56a5cba3d4c83a",
+      "derived_goal_objects": [
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "orange (distinct goal instance 1)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "avocado",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red onion",
+          "grey bin",
+          "in"
+        ],
+        [
+          "lychee",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange pumpkin",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange (distinct goal instance 2)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red pomegranate",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_transfer_2",
+      "episode": 0,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 526,
+      "video": "videos/robolab_long__comp_transfer_2__layout00__Gemini4-Neon__SUCCESS__526steps.mp4",
+      "video_sha256": "d70caa2458d6a50a1e2ad6cc1b282728d60754d6b443c7b1db952d756977ec95",
+      "native_log": "native_results/robolab_long/comp_transfer_2/layout00/episode_log.yaml",
+      "native_log_sha256": "014e46d06a12e9338866e2ea98b81eac72ed5224b62e7dbff67871c708ef1c61",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 0,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout00__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "8d0ffdfca962a9fa47b59056f1173bf2fe7245eb5cc39e0df31ebeb3583a9fd1",
+      "native_log": "native_results/simplerenv_long/relay7e/layout00/episode_log.yaml",
+      "native_log_sha256": "72924d20d18c567b811abe70179be8581c37921975ee0f35f826e2a4a2ab36b4",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 0,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 245,
+      "video": "videos/simplerenv_long__split3__layout00__Gemini4-Neon__SUCCESS__245steps.mp4",
+      "video_sha256": "1a94ee2aebcf3a5074a879d6c98ed043d305a441f4f21ff4106d0fb153341dec",
+      "native_log": "native_results/simplerenv_long/split3/layout00/episode_log.yaml",
+      "native_log_sha256": "4f20300cfb33841aa1c4481899d079b77cf5e6c0ad6df53d1cef6b0461fbe7c4",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene36_1goal",
+      "episode": 0,
+      "success": true,
+      "subgoals_done": 1,
+      "subgoals": 1,
+      "steps": 53,
+      "video": "videos/robotarena_long__scene36_1goal__layout00__Gemini4-Neon__SUCCESS__53steps.mp4",
+      "video_sha256": "6b273365c78b91b2d13bff9d39f8719032e327545b353246e1b8b17a09991156",
+      "native_log": "native_results/robotarena_long/scene36_1goal/layout00/episode_log.yaml",
+      "native_log_sha256": "c5b783221ab672e19d5284b3224f81a0137c9c6daf9aa5af7185a92738161fb7",
+      "derived_goal_objects": [
+        [
+          "fork",
+          "pan",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene36_1goal",
+      "episode": 1,
+      "success": true,
+      "subgoals_done": 1,
+      "subgoals": 1,
+      "steps": 53,
+      "video": "videos/robotarena_long__scene36_1goal__layout01__Gemini4-Neon__SUCCESS__53steps.mp4",
+      "video_sha256": "75176e93093419a554be1a818816459f2fdf79108f036fa50a5a8b563a4bc121",
+      "native_log": "native_results/robotarena_long/scene36_1goal/layout01/episode_log.yaml",
+      "native_log_sha256": "70dde10b53b5b8c4d668098cac7706de697151cc88b3449b57a9c5f29622a683",
+      "derived_goal_objects": [
+        [
+          "fork",
+          "pan",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene45_6goal",
+      "episode": 0,
+      "success": false,
+      "subgoals_done": 4,
+      "subgoals": 6,
+      "steps": 600,
+      "video": "videos/robotarena_long__scene45_6goal__layout00__Gemini4-Neon__FAILURE__600steps.mp4",
+      "video_sha256": "ecb8cda4773794265d5f8907c3baec372b6ccb5f7b1eda11ccda993d4364920f",
+      "native_log": "native_results/robotarena_long/scene45_6goal/layout00/episode_log.yaml",
+      "native_log_sha256": "c50d0311899e95639c18e3ce443afa964a32e75ccca23d2275ce23a2b43ff178",
+      "derived_goal_objects": [
+        [
+          "blue bowl",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "sushi toy",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "cheese",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "banana",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "mushroom",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "purple cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene45_6goal",
+      "episode": 1,
+      "success": false,
+      "subgoals_done": 5,
+      "subgoals": 6,
+      "steps": 600,
+      "video": "videos/robotarena_long__scene45_6goal__layout01__Gemini4-Neon__FAILURE__600steps.mp4",
+      "video_sha256": "bd2f41f7ac49bcf7f8261c5f7c8b05ab449a3584e775c0d4b8c5c61671624d0e",
+      "native_log": "native_results/robotarena_long/scene45_6goal/layout01/episode_log.yaml",
+      "native_log_sha256": "74548c212a0753e41aaf862efb4ec1cd2920243d5db29c9c91d6ec2dbffe1cfd",
+      "derived_goal_objects": [
+        [
+          "blue bowl",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "sushi toy",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "cheese",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "banana",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "mushroom",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "purple cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene54_split_3",
+      "episode": 0,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 232,
+      "video": "videos/robotarena_long__scene54_split_3__layout00__Gemini4-Neon__SUCCESS__232steps.mp4",
+      "video_sha256": "9a0192bc0b62b96813ce5b35b37efd2d455b578cd1e958b23e98a75ff8fe7e50",
+      "native_log": "native_results/robotarena_long/scene54_split_3/layout00/episode_log.yaml",
+      "native_log_sha256": "63592fbb4fc71a30ca8cf60c239ba2aff37b1eaa36208a07af0fbd7c2b33f16b",
+      "derived_goal_objects": [
+        [
+          "spoon",
+          "cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "cloth",
+          "on"
+        ],
+        [
+          "chicken drumstick",
+          "pot",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene54_split_3",
+      "episode": 1,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 232,
+      "video": "videos/robotarena_long__scene54_split_3__layout01__Gemini4-Neon__SUCCESS__232steps.mp4",
+      "video_sha256": "afd841ab6b70d2f5a83ec7a94321e9f85f9db9811efcf573837e8a0439a7668c",
+      "native_log": "native_results/robotarena_long/scene54_split_3/layout01/episode_log.yaml",
+      "native_log_sha256": "1934806134a255f198fde2225d8042aeaaf686ed7162aeb7db1786c7dc06e7f9",
+      "derived_goal_objects": [
+        [
+          "spoon",
+          "cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "cloth",
+          "on"
+        ],
+        [
+          "chicken drumstick",
+          "pot",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene76_2goal",
+      "episode": 0,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 147,
+      "video": "videos/robotarena_long__scene76_2goal__layout00__Gemini4-Neon__SUCCESS__147steps.mp4",
+      "video_sha256": "d456143dbe947ee2b12eac068bf1ed167354906abd7e890d7f3693f65d017c51",
+      "native_log": "native_results/robotarena_long/scene76_2goal/layout00/episode_log.yaml",
+      "native_log_sha256": "3d8948f7495b8fe094664da7a5cf4d71b97053a99be9da58b33862f3e27bf47e",
+      "derived_goal_objects": [
+        [
+          "metal pot",
+          "yellow cloth",
+          "on"
+        ],
+        [
+          "mushroom toy",
+          "yellow cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene76_2goal",
+      "episode": 1,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 138,
+      "video": "videos/robotarena_long__scene76_2goal__layout01__Gemini4-Neon__SUCCESS__138steps.mp4",
+      "video_sha256": "48796884573da609e080f4e3cc0e8d662cef52fc010c5c30e436005c83ff543d",
+      "native_log": "native_results/robotarena_long/scene76_2goal/layout01/episode_log.yaml",
+      "native_log_sha256": "315a02105cbc14263cf51259ce552f979657a9192395bef61112929c51cb948e",
+      "derived_goal_objects": [
+        [
+          "metal pot",
+          "yellow cloth",
+          "on"
+        ],
+        [
+          "mushroom toy",
+          "yellow cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_ordered_bin_4",
+      "episode": 1,
+      "success": true,
+      "subgoals_done": 4,
+      "subgoals": 4,
+      "steps": 1172,
+      "video": "videos/robolab_long__comp_ordered_bin_4__layout01__Gemini4-Neon__SUCCESS__1172steps.mp4",
+      "video_sha256": "b98a73c051a46023ff5fdea6036bc583bc51af48677220cd56e5629e3c390698",
+      "native_log": "native_results/robolab_long/comp_ordered_bin_4/layout01/episode_log.yaml",
+      "native_log_sha256": "dc4dbaac57cb851e1168012ae10c3e9fd3faacfe2db3108e5e80ec966ff13897",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_relay_3",
+      "episode": 1,
+      "success": true,
+      "subgoals_done": 6,
+      "subgoals": 6,
+      "steps": 1499,
+      "video": "videos/robolab_long__comp_relay_3__layout01__Gemini4-Neon__SUCCESS__1499steps.mp4",
+      "video_sha256": "b742a4f7d01d9a54586aaa830c2b5b798b686fb4b09c78abcbf0498afb64e63e",
+      "native_log": "native_results/robolab_long/comp_relay_3/layout01/episode_log.yaml",
+      "native_log_sha256": "e636e33b9b553513e2ab5f0207ebe2bd6a47d1a7a8bdf5f4f7614123723e28e0",
+      "derived_goal_objects": [
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_route_10",
+      "episode": 1,
+      "success": false,
+      "subgoals_done": 1,
+      "subgoals": 10,
+      "steps": 4950,
+      "video": "videos/robolab_long__comp_route_10__layout01__Gemini4-Neon__FAILURE__4950steps.mp4",
+      "video_sha256": "78e0585b72611253e5256b900e4b43a8dee389858b9f70adf4af5a7726c65a64",
+      "native_log": "native_results/robolab_long/comp_route_10/layout01/episode_log.yaml",
+      "native_log_sha256": "68ca49d931c267cd6f01003c2d322d5e5e1e04b5360f06f9bc7d41d861d422c3",
+      "derived_goal_objects": [
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "orange (distinct goal instance 1)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "avocado",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red onion",
+          "grey bin",
+          "in"
+        ],
+        [
+          "lychee",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange pumpkin",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange (distinct goal instance 2)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red pomegranate",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_transfer_2",
+      "episode": 1,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 560,
+      "video": "videos/robolab_long__comp_transfer_2__layout01__Gemini4-Neon__SUCCESS__560steps.mp4",
+      "video_sha256": "14209937ee2bef0daaf149b30afd89c1c6d348defa3758e5594e39bf72c73aaf",
+      "native_log": "native_results/robolab_long/comp_transfer_2/layout01/episode_log.yaml",
+      "native_log_sha256": "892d1ce61c73ed9226b0c63ad80db99335f484367c876cb371d8f42f6942dd20",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 1,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 414,
+      "video": "videos/simplerenv_long__relay7e__layout01__Gemini4-Neon__SUCCESS__414steps.mp4",
+      "video_sha256": "ae40e28034221b6805bca0cbfe127f9aaf01ff848407851b7426e1c2de1e18f4",
+      "native_log": "native_results/simplerenv_long/relay7e/layout01/episode_log.yaml",
+      "native_log_sha256": "f198ea83f48bd6f977324e0a7e095fbbd860bcda9ed13fd196d0217f8d5b15d5",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 1,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 169,
+      "video": "videos/simplerenv_long__split3__layout01__Gemini4-Neon__SUCCESS__169steps.mp4",
+      "video_sha256": "06ee851f315255cb20c73c87fbe8949364d002350974b60cb118060f31571061",
+      "native_log": "native_results/simplerenv_long/split3/layout01/episode_log.yaml",
+      "native_log_sha256": "8e004a1472cfe469519537d520ca16485d931e31954edaf5bc6ac8869f69381a",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_ordered_bin_4",
+      "episode": 2,
+      "success": false,
+      "subgoals_done": 1,
+      "subgoals": 4,
+      "steps": 2700,
+      "video": "videos/robolab_long__comp_ordered_bin_4__layout02__Gemini4-Neon__FAILURE__2700steps.mp4",
+      "video_sha256": "beee96e262250bef680ed00498272b6f3ff7801121f53470a54121a9ef074bb4",
+      "native_log": "native_results/robolab_long/comp_ordered_bin_4/layout02/episode_log.yaml",
+      "native_log_sha256": "b24cc1ccda0da0bbb703533f3b06f1b5cad5cfec82661772602533df9043c895",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_relay_3",
+      "episode": 2,
+      "success": false,
+      "subgoals_done": 5,
+      "subgoals": 6,
+      "steps": 2700,
+      "video": "videos/robolab_long__comp_relay_3__layout02__Gemini4-Neon__FAILURE__2700steps.mp4",
+      "video_sha256": "74814d571ad75837d5c1e28c6598de203e1e99cb84db9de00bc14ae8b508bea1",
+      "native_log": "native_results/robolab_long/comp_relay_3/layout02/episode_log.yaml",
+      "native_log_sha256": "2a0ddea2f06a80ae40b57d111127cb51f3d55200e455d9b28d07fa3e37c37d20",
+      "derived_goal_objects": [
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_route_10",
+      "episode": 2,
+      "success": false,
+      "subgoals_done": 1,
+      "subgoals": 10,
+      "steps": 4950,
+      "video": "videos/robolab_long__comp_route_10__layout02__Gemini4-Neon__FAILURE__4950steps.mp4",
+      "video_sha256": "c8244a603971a3677bc863eebc9f2406da0daa17e00171737b55ead42bb82ade",
+      "native_log": "native_results/robolab_long/comp_route_10/layout02/episode_log.yaml",
+      "native_log_sha256": "2d559b506ccf052d16147edf144ac43b7d59e00d2ccdc1326c4f2a9c7dce91c1",
+      "derived_goal_objects": [
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "orange (distinct goal instance 1)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "avocado",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red onion",
+          "grey bin",
+          "in"
+        ],
+        [
+          "lychee",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange pumpkin",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange (distinct goal instance 2)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red pomegranate",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_transfer_2",
+      "episode": 2,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 444,
+      "video": "videos/robolab_long__comp_transfer_2__layout02__Gemini4-Neon__SUCCESS__444steps.mp4",
+      "video_sha256": "66962a24b197595ca2c6c3ad72221da1cd82da29fd00cf132c04a50ffd73daf1",
+      "native_log": "native_results/robolab_long/comp_transfer_2/layout02/episode_log.yaml",
+      "native_log_sha256": "0c834bfc8bf8b24eb32ee540cd09beaff7d09810007749943ae03c96e27b2813",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 2,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout02__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "121ad5e6c7723f496aa31d7ef1e2f7dc255f79b2cdab50c40bc7c513a259ed25",
+      "native_log": "native_results/simplerenv_long/relay7e/layout02/episode_log.yaml",
+      "native_log_sha256": "339dc94822869d08ec74efaedff050e1e269e09693165289940028f2acd1cab3",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 2,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout02__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "f099e26a49ef1a87a5e3482bce1b1f2cd89e5bfdbb7276bad6487a76095e119a",
+      "native_log": "native_results/simplerenv_long/split3/layout02/episode_log.yaml",
+      "native_log_sha256": "e578f768f7f8295e6a387fd24fb3f7f90eab7697613e69e91592b64a64dbdc47",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene36_1goal",
+      "episode": 2,
+      "success": true,
+      "subgoals_done": 1,
+      "subgoals": 1,
+      "steps": 53,
+      "video": "videos/robotarena_long__scene36_1goal__layout02__Gemini4-Neon__SUCCESS__53steps.mp4",
+      "video_sha256": "92f0ca1ade1a99d91802af267bde39d6b04aa8f5f94f97af98750b1ea9c3b95a",
+      "native_log": "native_results/robotarena_long/scene36_1goal/layout02/episode_log.yaml",
+      "native_log_sha256": "c3fa340f5706cc44c424a621371596869746933bedcb42b889489ad24f8febff",
+      "derived_goal_objects": [
+        [
+          "fork",
+          "pan",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene36_1goal",
+      "episode": 3,
+      "success": true,
+      "subgoals_done": 1,
+      "subgoals": 1,
+      "steps": 52,
+      "video": "videos/robotarena_long__scene36_1goal__layout03__Gemini4-Neon__SUCCESS__52steps.mp4",
+      "video_sha256": "d060de2d7d5dc3c1f08d650290d4ce06e71df998ce6e5eddcb7595e4af5f06f2",
+      "native_log": "native_results/robotarena_long/scene36_1goal/layout03/episode_log.yaml",
+      "native_log_sha256": "c964937d9ef8f07def192dfb3b4e85613c61307dfb4d52b6f0cd6f98f9d88d87",
+      "derived_goal_objects": [
+        [
+          "fork",
+          "pan",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene45_6goal",
+      "episode": 2,
+      "success": false,
+      "subgoals_done": 4,
+      "subgoals": 6,
+      "steps": 600,
+      "video": "videos/robotarena_long__scene45_6goal__layout02__Gemini4-Neon__FAILURE__600steps.mp4",
+      "video_sha256": "a6aaa3c4a565d114b19f2585b80f2b41cb2fde538880471f5c728706f6b21195",
+      "native_log": "native_results/robotarena_long/scene45_6goal/layout02/episode_log.yaml",
+      "native_log_sha256": "9b918e1c85fd0bf0bc205122860e5752cb88ffadd8d2c9daf1d5e81e67ffe229",
+      "derived_goal_objects": [
+        [
+          "blue bowl",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "sushi toy",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "cheese",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "banana",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "mushroom",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "purple cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene45_6goal",
+      "episode": 3,
+      "success": true,
+      "subgoals_done": 6,
+      "subgoals": 6,
+      "steps": 393,
+      "video": "videos/robotarena_long__scene45_6goal__layout03__Gemini4-Neon__SUCCESS__393steps.mp4",
+      "video_sha256": "0f75612cd8c062386477c5287a54f0ad78f631d6caea3f196db732aadb03c0ff",
+      "native_log": "native_results/robotarena_long/scene45_6goal/layout03/episode_log.yaml",
+      "native_log_sha256": "13833e40331b12e664098db2fb4a9a5edb6a98e4adaa1c6d931bc0ce2f08efc5",
+      "derived_goal_objects": [
+        [
+          "blue bowl",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "sushi toy",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "cheese",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "banana",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "mushroom",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "purple cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene54_split_3",
+      "episode": 2,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 211,
+      "video": "videos/robotarena_long__scene54_split_3__layout02__Gemini4-Neon__SUCCESS__211steps.mp4",
+      "video_sha256": "f9136fbea90f30802dc3c78fd514148a20e2cf81047f9fa549fd3735cbf0903c",
+      "native_log": "native_results/robotarena_long/scene54_split_3/layout02/episode_log.yaml",
+      "native_log_sha256": "94f181b8cc7c799775eb367df12f5e5707339b93b4c574f2f1de3a70a0143712",
+      "derived_goal_objects": [
+        [
+          "spoon",
+          "cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "cloth",
+          "on"
+        ],
+        [
+          "chicken drumstick",
+          "pot",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene54_split_3",
+      "episode": 3,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 198,
+      "video": "videos/robotarena_long__scene54_split_3__layout03__Gemini4-Neon__SUCCESS__198steps.mp4",
+      "video_sha256": "7db80ff1de92342868295843aad1fbfb6d7136478e521a0b8cc2133b683b572c",
+      "native_log": "native_results/robotarena_long/scene54_split_3/layout03/episode_log.yaml",
+      "native_log_sha256": "199c39620c7b41404130ed49277fe69420a064b775ce0e325f41422aa79ef510",
+      "derived_goal_objects": [
+        [
+          "spoon",
+          "cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "cloth",
+          "on"
+        ],
+        [
+          "chicken drumstick",
+          "pot",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene76_2goal",
+      "episode": 2,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 175,
+      "video": "videos/robotarena_long__scene76_2goal__layout02__Gemini4-Neon__SUCCESS__175steps.mp4",
+      "video_sha256": "917c02d856fb41bf81c8c4cf0c3e8ea94e977461fb8b0a61397308b6dfb91c31",
+      "native_log": "native_results/robotarena_long/scene76_2goal/layout02/episode_log.yaml",
+      "native_log_sha256": "27a8d0a8ea0e2cf1c1584a024459f06e891245c897e259d9c40539125c824b9e",
+      "derived_goal_objects": [
+        [
+          "metal pot",
+          "yellow cloth",
+          "on"
+        ],
+        [
+          "mushroom toy",
+          "yellow cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene76_2goal",
+      "episode": 3,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 138,
+      "video": "videos/robotarena_long__scene76_2goal__layout03__Gemini4-Neon__SUCCESS__138steps.mp4",
+      "video_sha256": "9e3bc71698f8be2650c10d0bb0ce6028556f277380292eb9b9686fed2cb3e1fe",
+      "native_log": "native_results/robotarena_long/scene76_2goal/layout03/episode_log.yaml",
+      "native_log_sha256": "a1f8165a62b9e677507c0bbf816ad065bee3796cd8e991e1fc7b0f1777bf6c1e",
+      "derived_goal_objects": [
+        [
+          "metal pot",
+          "yellow cloth",
+          "on"
+        ],
+        [
+          "mushroom toy",
+          "yellow cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_ordered_bin_4",
+      "episode": 3,
+      "success": false,
+      "subgoals_done": 1,
+      "subgoals": 4,
+      "steps": 2700,
+      "video": "videos/robolab_long__comp_ordered_bin_4__layout03__Gemini4-Neon__FAILURE__2700steps.mp4",
+      "video_sha256": "fdc13d100bc8d48447c28d782782bad6d5ca47e814601c86adeba7bf4e01725c",
+      "native_log": "native_results/robolab_long/comp_ordered_bin_4/layout03/episode_log.yaml",
+      "native_log_sha256": "166d37efb2677782e4af46a80e8a9ab2a397567aa833a3ec6d8e5544ff81a7b2",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_relay_3",
+      "episode": 3,
+      "success": false,
+      "subgoals_done": 0,
+      "subgoals": 6,
+      "steps": 2700,
+      "video": "videos/robolab_long__comp_relay_3__layout03__Gemini4-Neon__FAILURE__2700steps.mp4",
+      "video_sha256": "6845e53600b4d2d781e1af052c2ee6cb2ccbba63a538279b23d2d9a66be0c16b",
+      "native_log": "native_results/robolab_long/comp_relay_3/layout03/episode_log.yaml",
+      "native_log_sha256": "656d44655c3853e613fe9bfbe89432e7c27dead6c12612218462b3685d955d87",
+      "derived_goal_objects": [
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_route_10",
+      "episode": 3,
+      "success": false,
+      "subgoals_done": 9,
+      "subgoals": 10,
+      "steps": 4950,
+      "video": "videos/robolab_long__comp_route_10__layout03__Gemini4-Neon__FAILURE__4950steps.mp4",
+      "video_sha256": "f324b213c2d8b43059a91f724ee8c3a4290e8fe13cb1dc070eac8f5d07cf5dfa",
+      "native_log": "native_results/robolab_long/comp_route_10/layout03/episode_log.yaml",
+      "native_log_sha256": "a843deb08e148a4ffbe1ff4778a35a9b32e9091ee4a33dfc9c9294bb02c57435",
+      "derived_goal_objects": [
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "orange (distinct goal instance 1)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "avocado",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red onion",
+          "grey bin",
+          "in"
+        ],
+        [
+          "lychee",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange pumpkin",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange (distinct goal instance 2)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red pomegranate",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_transfer_2",
+      "episode": 3,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 449,
+      "video": "videos/robolab_long__comp_transfer_2__layout03__Gemini4-Neon__SUCCESS__449steps.mp4",
+      "video_sha256": "b71f80c89f6f383983e076a8aff61813abbd916a3a884dfe967da5b859832d37",
+      "native_log": "native_results/robolab_long/comp_transfer_2/layout03/episode_log.yaml",
+      "native_log_sha256": "8a37017d5f48374b6d8d1ef3d96d3f7f321ca5855e8bc6af51b5cb82fb11e8c0",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 3,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout03__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "1e112bdc129115c9d4a01279ff3036c46a0f9a3244fab66e5916dd9374d79140",
+      "native_log": "native_results/simplerenv_long/relay7e/layout03/episode_log.yaml",
+      "native_log_sha256": "3e44dca99c0c4debab5786937be6994ff1ce6ad6eee45430a986ce55a43e5d4f",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 3,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout03__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "d3605dbd6cc398055f5c6cb71a59e0d796a30da88ac8710b7250adc42ca15e38",
+      "native_log": "native_results/simplerenv_long/split3/layout03/episode_log.yaml",
+      "native_log_sha256": "0d08a396f6842a7446890885d0a71335b5510b06a0269158bee20395d4792306",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_ordered_bin_4",
+      "episode": 4,
+      "success": true,
+      "subgoals_done": 4,
+      "subgoals": 4,
+      "steps": 883,
+      "video": "videos/robolab_long__comp_ordered_bin_4__layout04__Gemini4-Neon__SUCCESS__883steps.mp4",
+      "video_sha256": "e406b4def637c9fd0eb6d8880a023465067f9718e1e00a7535b0c51cf72c3e9e",
+      "native_log": "native_results/robolab_long/comp_ordered_bin_4/layout04/episode_log.yaml",
+      "native_log_sha256": "5897f3dcc0aa055063922e7084b8336bf60b686aba37712d6d5b8a7a74de59cb",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_relay_3",
+      "episode": 4,
+      "success": true,
+      "subgoals_done": 6,
+      "subgoals": 6,
+      "steps": 1916,
+      "video": "videos/robolab_long__comp_relay_3__layout04__Gemini4-Neon__SUCCESS__1916steps.mp4",
+      "video_sha256": "584fe96f85b822c33b9364733dd4e7ca9e4aa7135c4d51ffba84d576c021ec99",
+      "native_log": "native_results/robolab_long/comp_relay_3/layout04/episode_log.yaml",
+      "native_log_sha256": "2ff12373517b5688c6558f43b0244afd70d33a7441f6ec131f096cc80099c725",
+      "derived_goal_objects": [
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_route_10",
+      "episode": 4,
+      "success": false,
+      "subgoals_done": 6,
+      "subgoals": 10,
+      "steps": 4950,
+      "video": "videos/robolab_long__comp_route_10__layout04__Gemini4-Neon__FAILURE__4950steps.mp4",
+      "video_sha256": "e6ce8172c748c842c79312069ba4a225e253c4de42b717b290c4757e67a0e4f2",
+      "native_log": "native_results/robolab_long/comp_route_10/layout04/episode_log.yaml",
+      "native_log_sha256": "50ca5db0016cd65394cbf47444f8c08bdd2a431327798cd941df4d29d3d64570",
+      "derived_goal_objects": [
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "orange (distinct goal instance 1)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "avocado",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red onion",
+          "grey bin",
+          "in"
+        ],
+        [
+          "lychee",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange pumpkin",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange (distinct goal instance 2)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red pomegranate",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_transfer_2",
+      "episode": 4,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 477,
+      "video": "videos/robolab_long__comp_transfer_2__layout04__Gemini4-Neon__SUCCESS__477steps.mp4",
+      "video_sha256": "ec11ab658ebaa84a64cdda8d252a319f5dd692c2dbf42d9468099c9f902c491d",
+      "native_log": "native_results/robolab_long/comp_transfer_2/layout04/episode_log.yaml",
+      "native_log_sha256": "766b81bbacc105a78e009bf418b308af1a45f001ebedbcffeb99e0e445ba9121",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 4,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout04__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "1a6143dab54c989620c78ae3f205ae0a7484686f0bb5b2bfbafee7ae1f056771",
+      "native_log": "native_results/simplerenv_long/relay7e/layout04/episode_log.yaml",
+      "native_log_sha256": "dd9b2d6c02daf246ad89b6aa1d9b99b5cd71ea3af225d1dbaf7ddd4dcc2c42a2",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 4,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout04__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "2020bd844ee6587fd04fb3a7466307c5e5fc3505050a909515cf28018086977a",
+      "native_log": "native_results/simplerenv_long/split3/layout04/episode_log.yaml",
+      "native_log_sha256": "d28b6836be624381f1cd3d5d686185a5d1031473ec191f3eb88aead068474b7f",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene36_1goal",
+      "episode": 4,
+      "success": true,
+      "subgoals_done": 1,
+      "subgoals": 1,
+      "steps": 53,
+      "video": "videos/robotarena_long__scene36_1goal__layout04__Gemini4-Neon__SUCCESS__53steps.mp4",
+      "video_sha256": "eadf885cc9ad383a87090cc555c6e6def9d3bde78bc0b9026f79093e8ff803ac",
+      "native_log": "native_results/robotarena_long/scene36_1goal/layout04/episode_log.yaml",
+      "native_log_sha256": "0896c3f1f9527e69581bfaf862dae0193369545aa3c96ce37eb15719ee08a630",
+      "derived_goal_objects": [
+        [
+          "fork",
+          "pan",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene36_1goal",
+      "episode": 5,
+      "success": true,
+      "subgoals_done": 1,
+      "subgoals": 1,
+      "steps": 64,
+      "video": "videos/robotarena_long__scene36_1goal__layout05__Gemini4-Neon__SUCCESS__64steps.mp4",
+      "video_sha256": "b8becfec8b0bd9cb98b42c8b8ed5677b33960e2afcafaf801b5dfaed93cc69d9",
+      "native_log": "native_results/robotarena_long/scene36_1goal/layout05/episode_log.yaml",
+      "native_log_sha256": "97285e30be922c82a60e577794ae0789e838ddbb3ff88a396441fcdd43ee45d7",
+      "derived_goal_objects": [
+        [
+          "fork",
+          "pan",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene45_6goal",
+      "episode": 4,
+      "success": false,
+      "subgoals_done": 4,
+      "subgoals": 6,
+      "steps": 600,
+      "video": "videos/robotarena_long__scene45_6goal__layout04__Gemini4-Neon__FAILURE__600steps.mp4",
+      "video_sha256": "eb04ac3020ee024e92216ea7900b6cfcdf9197a9f4c1b41269034e8d87089db0",
+      "native_log": "native_results/robotarena_long/scene45_6goal/layout04/episode_log.yaml",
+      "native_log_sha256": "1d2887d7309fceb84a82bf85d7db26be947c302660737f6b122d81e054dc93a0",
+      "derived_goal_objects": [
+        [
+          "blue bowl",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "sushi toy",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "cheese",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "banana",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "mushroom",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "purple cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene45_6goal",
+      "episode": 5,
+      "success": false,
+      "subgoals_done": 4,
+      "subgoals": 6,
+      "steps": 600,
+      "video": "videos/robotarena_long__scene45_6goal__layout05__Gemini4-Neon__FAILURE__600steps.mp4",
+      "video_sha256": "900ed6a566a454abbad634a93df225e09fd9f50d99ec8a95b94cd1e0c232de6b",
+      "native_log": "native_results/robotarena_long/scene45_6goal/layout05/episode_log.yaml",
+      "native_log_sha256": "62cccb691677220d62b6c78f8e224024e62c4a9dd9a43f3c35f8a9d0c9c54e51",
+      "derived_goal_objects": [
+        [
+          "blue bowl",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "sushi toy",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "cheese",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "banana",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "mushroom",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "purple cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene54_split_3",
+      "episode": 4,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 208,
+      "video": "videos/robotarena_long__scene54_split_3__layout04__Gemini4-Neon__SUCCESS__208steps.mp4",
+      "video_sha256": "85c7ebb499dae7e694e6e342d6c285b1b466850f82dfd300bec1d3edc4476beb",
+      "native_log": "native_results/robotarena_long/scene54_split_3/layout04/episode_log.yaml",
+      "native_log_sha256": "5b2b43a2c05ea2d6b35ba9af2c8274ae6a98f7dfed9f4a8440ce63e9b0d2ffaf",
+      "derived_goal_objects": [
+        [
+          "spoon",
+          "cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "cloth",
+          "on"
+        ],
+        [
+          "chicken drumstick",
+          "pot",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene54_split_3",
+      "episode": 5,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 196,
+      "video": "videos/robotarena_long__scene54_split_3__layout05__Gemini4-Neon__SUCCESS__196steps.mp4",
+      "video_sha256": "ec3e03abd4a9aa081dc372fcad8d0027245ec581479b505548091913302e3d20",
+      "native_log": "native_results/robotarena_long/scene54_split_3/layout05/episode_log.yaml",
+      "native_log_sha256": "9a42c2ac5fd6ee7d24796395a6eaed22a89f7fb4c9f558da2dba6a86f0e8751e",
+      "derived_goal_objects": [
+        [
+          "spoon",
+          "cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "cloth",
+          "on"
+        ],
+        [
+          "chicken drumstick",
+          "pot",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene76_2goal",
+      "episode": 4,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 134,
+      "video": "videos/robotarena_long__scene76_2goal__layout04__Gemini4-Neon__SUCCESS__134steps.mp4",
+      "video_sha256": "fe535882cd1b898f54b6a363f878b0a06f1e6de8d97c1e558651dd721c5b355e",
+      "native_log": "native_results/robotarena_long/scene76_2goal/layout04/episode_log.yaml",
+      "native_log_sha256": "b51a4a2a9511e9dad3c73c9fe3143482c06e795261073c2eac90bf8518c7eb75",
+      "derived_goal_objects": [
+        [
+          "metal pot",
+          "yellow cloth",
+          "on"
+        ],
+        [
+          "mushroom toy",
+          "yellow cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene76_2goal",
+      "episode": 5,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 146,
+      "video": "videos/robotarena_long__scene76_2goal__layout05__Gemini4-Neon__SUCCESS__146steps.mp4",
+      "video_sha256": "ef92ce35053c40fb44a871f54d28242afd238dbb842a5614a285767e6631a5e1",
+      "native_log": "native_results/robotarena_long/scene76_2goal/layout05/episode_log.yaml",
+      "native_log_sha256": "9fc47b5caafedf0080967a27a00d4092b0c7042590373543f99c6484840a79fe",
+      "derived_goal_objects": [
+        [
+          "metal pot",
+          "yellow cloth",
+          "on"
+        ],
+        [
+          "mushroom toy",
+          "yellow cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_ordered_bin_4",
+      "episode": 5,
+      "success": false,
+      "subgoals_done": 1,
+      "subgoals": 4,
+      "steps": 2700,
+      "video": "videos/robolab_long__comp_ordered_bin_4__layout05__Gemini4-Neon__FAILURE__2700steps.mp4",
+      "video_sha256": "57650a64a69f7ebe371544562ec7bc16c889342adf1ba5acb7cd0bf178b2e89e",
+      "native_log": "native_results/robolab_long/comp_ordered_bin_4/layout05/episode_log.yaml",
+      "native_log_sha256": "5d726f2c8b21b0152ccdd95327445d7980f21f198d8c5ddad6352a186cb8bab6",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_relay_3",
+      "episode": 5,
+      "success": true,
+      "subgoals_done": 6,
+      "subgoals": 6,
+      "steps": 2662,
+      "video": "videos/robolab_long__comp_relay_3__layout05__Gemini4-Neon__SUCCESS__2662steps.mp4",
+      "video_sha256": "c4a015f32a233e9ce7581686c220079b0d1a7b0e3981800e96f69da2cb4ffdc1",
+      "native_log": "native_results/robolab_long/comp_relay_3/layout05/episode_log.yaml",
+      "native_log_sha256": "e0a569330f244e48093fbadba1ab789300a27c232b2a9969e039cfcbae55c6cf",
+      "derived_goal_objects": [
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_route_10",
+      "episode": 5,
+      "success": true,
+      "subgoals_done": 10,
+      "subgoals": 10,
+      "steps": 4594,
+      "video": "videos/robolab_long__comp_route_10__layout05__Gemini4-Neon__SUCCESS__4594steps.mp4",
+      "video_sha256": "676be477463303152645fb4ca54e124d6f1ba56fda0f3ac1fcaa47b9b20abc1a",
+      "native_log": "native_results/robolab_long/comp_route_10/layout05/episode_log.yaml",
+      "native_log_sha256": "7883f539dc9b7d8b86c5f57920d234f1506418a0ffe84a6476b232da9dda7d4f",
+      "derived_goal_objects": [
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "orange (distinct goal instance 1)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "avocado",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red onion",
+          "grey bin",
+          "in"
+        ],
+        [
+          "lychee",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange pumpkin",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange (distinct goal instance 2)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red pomegranate",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_transfer_2",
+      "episode": 5,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 534,
+      "video": "videos/robolab_long__comp_transfer_2__layout05__Gemini4-Neon__SUCCESS__534steps.mp4",
+      "video_sha256": "e6ba3a87a3168519f229aac2e5b6cea9cbcc8ebf5e699a1eb722ed0dcfc85115",
+      "native_log": "native_results/robolab_long/comp_transfer_2/layout05/episode_log.yaml",
+      "native_log_sha256": "abd2a75511c15bbc948d1acc45b9a79aac3f67786066790638f96ac244f1e820",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 5,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout05__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "34d0ece74584cb6e7cbce1ab1793be0d7e82f538b76ff94dc0ca63c84541bb3b",
+      "native_log": "native_results/simplerenv_long/relay7e/layout05/episode_log.yaml",
+      "native_log_sha256": "5dbce89016143270a2c1745e39273b41c7b87d6dff96b56323ddc80aaa91a867",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 5,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout05__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "9ab7c67dac9bdac785ba4019f6d6b70e1ccdfa4ac01b0e021bc6f61d44fb629d",
+      "native_log": "native_results/simplerenv_long/split3/layout05/episode_log.yaml",
+      "native_log_sha256": "22143c1d7136620296473b7d697f68b9d9561886bac0bb4bf1a5b432b8217cba",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_ordered_bin_4",
+      "episode": 6,
+      "success": false,
+      "subgoals_done": 3,
+      "subgoals": 4,
+      "steps": 2700,
+      "video": "videos/robolab_long__comp_ordered_bin_4__layout06__Gemini4-Neon__FAILURE__2700steps.mp4",
+      "video_sha256": "52d88147f6be77fe5b55c6ad53c6a63a474fbf05a8fae44f875ea9392edbd06c",
+      "native_log": "native_results/robolab_long/comp_ordered_bin_4/layout06/episode_log.yaml",
+      "native_log_sha256": "ae66e0649961a8178efc72a784716737644c62bcfd343ba2f5963ce7f6cf847f",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_relay_3",
+      "episode": 6,
+      "success": true,
+      "subgoals_done": 6,
+      "subgoals": 6,
+      "steps": 1521,
+      "video": "videos/robolab_long__comp_relay_3__layout06__Gemini4-Neon__SUCCESS__1521steps.mp4",
+      "video_sha256": "80a5d00ae320c46847a0996f46d714eb99eb6b975208fb2ad2d7edc98944077b",
+      "native_log": "native_results/robolab_long/comp_relay_3/layout06/episode_log.yaml",
+      "native_log_sha256": "e77f7817bb848119722bf087d34c7ff4462cc593e46322ac82c321a48b47c302",
+      "derived_goal_objects": [
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_route_10",
+      "episode": 6,
+      "success": true,
+      "subgoals_done": 10,
+      "subgoals": 10,
+      "steps": 2851,
+      "video": "videos/robolab_long__comp_route_10__layout06__Gemini4-Neon__SUCCESS__2851steps.mp4",
+      "video_sha256": "aecfa6a8c4307c38955ddec2dba262f9dff2ddf95b0bc0b493ab2acd4adf0a55",
+      "native_log": "native_results/robolab_long/comp_route_10/layout06/episode_log.yaml",
+      "native_log_sha256": "20006da131eca42eb9f16d41809d5b472996dbcdb453e4d7938bb458484132bf",
+      "derived_goal_objects": [
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "orange (distinct goal instance 1)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "avocado",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red onion",
+          "grey bin",
+          "in"
+        ],
+        [
+          "lychee",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange pumpkin",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange (distinct goal instance 2)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red pomegranate",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_transfer_2",
+      "episode": 6,
+      "success": false,
+      "subgoals_done": 1,
+      "subgoals": 2,
+      "steps": 1350,
+      "video": "videos/robolab_long__comp_transfer_2__layout06__Gemini4-Neon__FAILURE__1350steps.mp4",
+      "video_sha256": "3d61429cb9dc92fcc9181894f08565f262c670517011b708c1938f98fbbde661",
+      "native_log": "native_results/robolab_long/comp_transfer_2/layout06/episode_log.yaml",
+      "native_log_sha256": "94a07e74c60dbca79979c4739f1823ddbd7fbe06085302f523a3f507207820e5",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 6,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout06__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "e3e1ed7b3fe33c8a9ecc099047c9ac576c5e67e278e75ee643fbf44fa36ec191",
+      "native_log": "native_results/simplerenv_long/relay7e/layout06/episode_log.yaml",
+      "native_log_sha256": "0246231db25862b3ba512f8e4df5fe73150e6c6fe1df637a19cb198227494eae",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 6,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 169,
+      "video": "videos/simplerenv_long__split3__layout06__Gemini4-Neon__SUCCESS__169steps.mp4",
+      "video_sha256": "fddff1a43306b215e4161f9efb0e590c9c9b8a2e551fd42a83327b2b344bd06b",
+      "native_log": "native_results/simplerenv_long/split3/layout06/episode_log.yaml",
+      "native_log_sha256": "799c2964b12981d2510b4a011229b460b3e6f9aed1ce7628cf71a85e3450d939",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene36_1goal",
+      "episode": 6,
+      "success": true,
+      "subgoals_done": 1,
+      "subgoals": 1,
+      "steps": 53,
+      "video": "videos/robotarena_long__scene36_1goal__layout06__Gemini4-Neon__SUCCESS__53steps.mp4",
+      "video_sha256": "d3e2b939b661211635a91930cc3b43c22d5a5a8b185978b68c066d42fefc62c7",
+      "native_log": "native_results/robotarena_long/scene36_1goal/layout06/episode_log.yaml",
+      "native_log_sha256": "4b14f10041ccfa9e4895192ac942112641c4266ad79138343e887b8d79f9fedf",
+      "derived_goal_objects": [
+        [
+          "fork",
+          "pan",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene36_1goal",
+      "episode": 7,
+      "success": true,
+      "subgoals_done": 1,
+      "subgoals": 1,
+      "steps": 53,
+      "video": "videos/robotarena_long__scene36_1goal__layout07__Gemini4-Neon__SUCCESS__53steps.mp4",
+      "video_sha256": "d89dd55b36b220351fb42d054689b3224707e8bf555d732041732d4c2f7b0d60",
+      "native_log": "native_results/robotarena_long/scene36_1goal/layout07/episode_log.yaml",
+      "native_log_sha256": "ffc84e8d5e99634c154152c006651e91e17afbd109c6ef2204c7c8afa4ce5f7b",
+      "derived_goal_objects": [
+        [
+          "fork",
+          "pan",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene45_6goal",
+      "episode": 6,
+      "success": true,
+      "subgoals_done": 6,
+      "subgoals": 6,
+      "steps": 451,
+      "video": "videos/robotarena_long__scene45_6goal__layout06__Gemini4-Neon__SUCCESS__451steps.mp4",
+      "video_sha256": "8a08a8f671bab4adc9e1d85b052f8cfb2747fb7065a33faae63285ba28588de4",
+      "native_log": "native_results/robotarena_long/scene45_6goal/layout06/episode_log.yaml",
+      "native_log_sha256": "00860de1314870a724c9f1c7a9f9c7949cf042d94949f48ff23c2c1aad15f3a7",
+      "derived_goal_objects": [
+        [
+          "blue bowl",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "sushi toy",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "cheese",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "banana",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "mushroom",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "purple cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene45_6goal",
+      "episode": 7,
+      "success": false,
+      "subgoals_done": 4,
+      "subgoals": 6,
+      "steps": 600,
+      "video": "videos/robotarena_long__scene45_6goal__layout07__Gemini4-Neon__FAILURE__600steps.mp4",
+      "video_sha256": "ddce6f67ba1b48e67f6af5c6b8049690860fb118e031f049423efae68c6b2e46",
+      "native_log": "native_results/robotarena_long/scene45_6goal/layout07/episode_log.yaml",
+      "native_log_sha256": "3c4f01d22fcb19fe47ca0c0668eb333c352887fb47dcdc2879dba18042ce3e22",
+      "derived_goal_objects": [
+        [
+          "blue bowl",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "sushi toy",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "cheese",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "banana",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "mushroom",
+          "purple cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "purple cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene54_split_3",
+      "episode": 6,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 196,
+      "video": "videos/robotarena_long__scene54_split_3__layout06__Gemini4-Neon__SUCCESS__196steps.mp4",
+      "video_sha256": "6e2eb392bbe618c93108540c9e1158b6fa62229040e63b85b680f747ef93e144",
+      "native_log": "native_results/robotarena_long/scene54_split_3/layout06/episode_log.yaml",
+      "native_log_sha256": "bd89fbcd8f8b225f30f9b0deb47a112fa9871519bec681cf6c8ccfa2237cd599",
+      "derived_goal_objects": [
+        [
+          "spoon",
+          "cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "cloth",
+          "on"
+        ],
+        [
+          "chicken drumstick",
+          "pot",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene54_split_3",
+      "episode": 7,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 198,
+      "video": "videos/robotarena_long__scene54_split_3__layout07__Gemini4-Neon__SUCCESS__198steps.mp4",
+      "video_sha256": "87336ddf0ecf6a9b211d9ae509ba89edae3f2c1b440db0bca2cef5620dc04433",
+      "native_log": "native_results/robotarena_long/scene54_split_3/layout07/episode_log.yaml",
+      "native_log_sha256": "35ee5472ff39b65e667a7b40b92210c7a2d4e28a0e38dac4322518e0c1c4bfa8",
+      "derived_goal_objects": [
+        [
+          "spoon",
+          "cloth",
+          "on"
+        ],
+        [
+          "corn cob",
+          "cloth",
+          "on"
+        ],
+        [
+          "chicken drumstick",
+          "pot",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene76_2goal",
+      "episode": 6,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 185,
+      "video": "videos/robotarena_long__scene76_2goal__layout06__Gemini4-Neon__SUCCESS__185steps.mp4",
+      "video_sha256": "d8862db8e2db1da40eaa65915dd2cb3bd09e79c2702f6a5a38d4f9b9c43044c5",
+      "native_log": "native_results/robotarena_long/scene76_2goal/layout06/episode_log.yaml",
+      "native_log_sha256": "e4622a0f78d18a88fb8a8eec1cf990c98ce875d54b11722fa6e27f97dc798113",
+      "derived_goal_objects": [
+        [
+          "metal pot",
+          "yellow cloth",
+          "on"
+        ],
+        [
+          "mushroom toy",
+          "yellow cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robotarena_long",
+      "task": "scene76_2goal",
+      "episode": 7,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 125,
+      "video": "videos/robotarena_long__scene76_2goal__layout07__Gemini4-Neon__SUCCESS__125steps.mp4",
+      "video_sha256": "963040a39c6832ed32d56e8cbcd184200ea931f8555f9c6b3c584fe514e646a3",
+      "native_log": "native_results/robotarena_long/scene76_2goal/layout07/episode_log.yaml",
+      "native_log_sha256": "f000d10367569e12b84413b00d5e2d47aae1a381977587cca2b4a145df917a7e",
+      "derived_goal_objects": [
+        [
+          "metal pot",
+          "yellow cloth",
+          "on"
+        ],
+        [
+          "mushroom toy",
+          "yellow cloth",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_ordered_bin_4",
+      "episode": 7,
+      "success": false,
+      "subgoals_done": 1,
+      "subgoals": 4,
+      "steps": 2700,
+      "video": "videos/robolab_long__comp_ordered_bin_4__layout07__Gemini4-Neon__FAILURE__2700steps.mp4",
+      "video_sha256": "55bb1bb9e7627d9d44c6d6370ec32e763ec635d154b81b9432d26c1e8c536936",
+      "native_log": "native_results/robolab_long/comp_ordered_bin_4/layout07/episode_log.yaml",
+      "native_log_sha256": "a1cc2c054c546625aaa731e8ed4a46486e8bf4fca47e49dbc79f8d4a496cc031",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_relay_3",
+      "episode": 7,
+      "success": false,
+      "subgoals_done": 0,
+      "subgoals": 6,
+      "steps": 2700,
+      "video": "videos/robolab_long__comp_relay_3__layout07__Gemini4-Neon__FAILURE__2700steps.mp4",
+      "video_sha256": "1b95cfb405150f3339263e890ed11f1521e7e6524ab998cb4a93fa02ddb6ce98",
+      "native_log": "native_results/robolab_long/comp_relay_3/layout07/episode_log.yaml",
+      "native_log_sha256": "a7b3b93039863213573664b15fb58ecaef002d02afa3353efe11e678f4938651",
+      "derived_goal_objects": [
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow banana",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_route_10",
+      "episode": 7,
+      "success": false,
+      "subgoals_done": 9,
+      "subgoals": 10,
+      "steps": 4950,
+      "video": "videos/robolab_long__comp_route_10__layout07__Gemini4-Neon__FAILURE__4950steps.mp4",
+      "video_sha256": "f3ae858abdab58e0a860eab172ca300cd3fa09ab634c0d782e482d46057b1360",
+      "native_log": "native_results/robolab_long/comp_route_10/layout07/episode_log.yaml",
+      "native_log_sha256": "7b2e389759d3109f4400b2a9edfde3b5f5e3e0d8a3f969d8172ce8470505a4c4",
+      "derived_goal_objects": [
+        [
+          "yellow banana",
+          "white plate",
+          "on"
+        ],
+        [
+          "yellow lemon",
+          "white plate",
+          "on"
+        ],
+        [
+          "green lime",
+          "white plate",
+          "on"
+        ],
+        [
+          "orange (distinct goal instance 1)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "avocado",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red onion",
+          "grey bin",
+          "in"
+        ],
+        [
+          "lychee",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange pumpkin",
+          "grey bin",
+          "in"
+        ],
+        [
+          "orange (distinct goal instance 2)",
+          "grey bin",
+          "in"
+        ],
+        [
+          "red pomegranate",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "robolab_long",
+      "task": "comp_transfer_2",
+      "episode": 7,
+      "success": true,
+      "subgoals_done": 2,
+      "subgoals": 2,
+      "steps": 456,
+      "video": "videos/robolab_long__comp_transfer_2__layout07__Gemini4-Neon__SUCCESS__456steps.mp4",
+      "video_sha256": "87d8beaccd10d960deb22f9ec754d25670561f6951e1f12c9d69407cb88e1641",
+      "native_log": "native_results/robolab_long/comp_transfer_2/layout07/episode_log.yaml",
+      "native_log_sha256": "ccad26fffb5e38b16b13b14bb24b69a3fd8b43fa9f628663210b38a1ff5ad898",
+      "derived_goal_objects": [
+        [
+          "orange",
+          "grey bin",
+          "in"
+        ],
+        [
+          "yellow lemon",
+          "grey bin",
+          "in"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 7,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout07__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "fbb3ec74df9233f59d5176a6deb785b8e48931a20d60979a0be4101000979829",
+      "native_log": "native_results/simplerenv_long/relay7e/layout07/episode_log.yaml",
+      "native_log_sha256": "33b0b7017e8cd6b8bb67b8174dd7214998ce5ae05b78431220c774ccf244eb78",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 7,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 169,
+      "video": "videos/simplerenv_long__split3__layout07__Gemini4-Neon__SUCCESS__169steps.mp4",
+      "video_sha256": "05c08438efce15e47c96903fdb158912b728a17694a4f91a10a6f0a7d8d9c75f",
+      "native_log": "native_results/simplerenv_long/split3/layout07/episode_log.yaml",
+      "native_log_sha256": "d1f115471e6cfaf2a38f4c6170aeb47882a462403ba9cff4a06d43efd61af799",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 8,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout08__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "7fb50c45e458c91b65360503dbbf7b323af07d12dacde94bb65673e805f5955f",
+      "native_log": "native_results/simplerenv_long/relay7e/layout08/episode_log.yaml",
+      "native_log_sha256": "0fdaf59170ed938fdce3f9545c77dac6634c8e73f96abe832a241f5d00275e5a",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 8,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 169,
+      "video": "videos/simplerenv_long__split3__layout08__Gemini4-Neon__SUCCESS__169steps.mp4",
+      "video_sha256": "d36980e47ba162b1bb5ac1398c8ea5b6b3bfe14c744b98411df348eba2668a7a",
+      "native_log": "native_results/simplerenv_long/split3/layout08/episode_log.yaml",
+      "native_log_sha256": "743b213003fd53f60917a8608f77e662b79b59a62c0d0a1a2850283df7e87ee0",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 9,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 414,
+      "video": "videos/simplerenv_long__relay7e__layout09__Gemini4-Neon__SUCCESS__414steps.mp4",
+      "video_sha256": "381c8a97210c57c6df7810e655fc020958f0dec3842896b532a29e7cc4dc8457",
+      "native_log": "native_results/simplerenv_long/relay7e/layout09/episode_log.yaml",
+      "native_log_sha256": "bfe946901f78056606796fd04068156eb62326c46942cc8579ac729716e794e6",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 9,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout09__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "caf11fb5aae6f0e185a0951356af21598a983a1039f09a41474d4d7ca7dbcbb8",
+      "native_log": "native_results/simplerenv_long/split3/layout09/episode_log.yaml",
+      "native_log_sha256": "66f983d7360b530933b1c07e54f1f944252a937428f18f895697c9dbe53f4f16",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 10,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout10__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "54d281eb83a20300c54e5a4a4c34d139baa976fea5035cada384aea9c834d863",
+      "native_log": "native_results/simplerenv_long/relay7e/layout10/episode_log.yaml",
+      "native_log_sha256": "47ba07ff2a35582925f0ddc2a587c6592f12c4a7f349e964812a111b4b5e61df",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 10,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 169,
+      "video": "videos/simplerenv_long__split3__layout10__Gemini4-Neon__SUCCESS__169steps.mp4",
+      "video_sha256": "74201e178cb591e8a31d02d2cc7948fd906738c6b2f7be4305cf702c9f87d636",
+      "native_log": "native_results/simplerenv_long/split3/layout10/episode_log.yaml",
+      "native_log_sha256": "b1debf1ea7feec31bb77a8fe9f45fd69f421c36355f5ceb080c0f5622e0184d1",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 11,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout11__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "0e9b15e938a5637e9a07fcd2cca437e33ddd9970f8021baf77a625e4b9b2f595",
+      "native_log": "native_results/simplerenv_long/relay7e/layout11/episode_log.yaml",
+      "native_log_sha256": "022924cb2d0401d036fa2fc27c5fa377d02f9e887242cac00d8f8dfdfa347383",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 11,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout11__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "24b8b7c4eecc087975bf07f69250d6e9a4a6ad7f7495ed24134e602101972fb0",
+      "native_log": "native_results/simplerenv_long/split3/layout11/episode_log.yaml",
+      "native_log_sha256": "8be131b978ffa962dd5a58525f4070c5282c9ce14a79ac7ea0bc62cdb1f81589",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 12,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout12__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "4160710b8a09c6cc5b6c44c79e677482afe1138493a59c352d03c1d9b7284e7b",
+      "native_log": "native_results/simplerenv_long/relay7e/layout12/episode_log.yaml",
+      "native_log_sha256": "57a1bbb6680665523910f18806bb3f1153028805b9448018e92b9a494e1ad5a9",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 12,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout12__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "16915bd5b7727736581e6b0a8155aaf30fbaaf4e1e90556c17e728051ac195c5",
+      "native_log": "native_results/simplerenv_long/split3/layout12/episode_log.yaml",
+      "native_log_sha256": "f84a74064e216d00dc4655159527993973c89b541f552ec2205201bb0c82e5ca",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 13,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 414,
+      "video": "videos/simplerenv_long__relay7e__layout13__Gemini4-Neon__SUCCESS__414steps.mp4",
+      "video_sha256": "9773916f7e2116d2b4218b1fc334ff9adcc6ed7dd9f6258d6507341a901ca029",
+      "native_log": "native_results/simplerenv_long/relay7e/layout13/episode_log.yaml",
+      "native_log_sha256": "a5b64a33b4870cb59bf1117449e013f963cd9494e0879b543098a4a1a8908400",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 13,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 197,
+      "video": "videos/simplerenv_long__split3__layout13__Gemini4-Neon__SUCCESS__197steps.mp4",
+      "video_sha256": "34623aaa8ee03553f4fa162766839fc2098c8ec7c44a12924a6d7f647ae29650",
+      "native_log": "native_results/simplerenv_long/split3/layout13/episode_log.yaml",
+      "native_log_sha256": "6045e4b74e630c3cda3b8ab318f11aeaeff1c4d92d87bc6152a8eb3c12072aef",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 14,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout14__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "629361b37857791a303468b6bcc453172c0d57a15e53a43bf131d8b782390386",
+      "native_log": "native_results/simplerenv_long/relay7e/layout14/episode_log.yaml",
+      "native_log_sha256": "d933d16473f721853bdc5f680a75826ddc5d5cb081d941ec626bc981e57422eb",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 14,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 169,
+      "video": "videos/simplerenv_long__split3__layout14__Gemini4-Neon__SUCCESS__169steps.mp4",
+      "video_sha256": "f667d86789569f72a4fdbaab41ddfc5c07a2e33b17cd72e28ddea590f288cd2b",
+      "native_log": "native_results/simplerenv_long/split3/layout14/episode_log.yaml",
+      "native_log_sha256": "3ae339205a50c63a4274ef7d7818a0d0e544d13c5c49644ffdc008457b8703c2",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 15,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout15__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "f044e049bd5822948fd328ca489fd7565435aec605a882dc3e8e41727c596f33",
+      "native_log": "native_results/simplerenv_long/relay7e/layout15/episode_log.yaml",
+      "native_log_sha256": "ba6f615f168b80cb96ed801b9ffa6ad8505673428e69e43df565ad665702c136",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 15,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout15__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "fd60edaa90f9596d4f90d9e8f0076bb0f56a5ad40e4487bc59b162274de010c4",
+      "native_log": "native_results/simplerenv_long/split3/layout15/episode_log.yaml",
+      "native_log_sha256": "f9360e154962c3bd365000cd409f3b50112ce5817a94e9e3d44c030ec8d4aee1",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 16,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout16__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "fba811ac80c7bdc95e71c9e35d04395c53a2c50d9b4e2dac886b3a650d80b673",
+      "native_log": "native_results/simplerenv_long/relay7e/layout16/episode_log.yaml",
+      "native_log_sha256": "2dfb1f1225c735108cf1ad6a3b2dd1ddd3edd12509cfba4414c1d0f65495cf97",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 16,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout16__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "4c46c657dd91169d198dc6ea8fe2ff35eb786b40fc63c6f6eb5e0dc6857a70e8",
+      "native_log": "native_results/simplerenv_long/split3/layout16/episode_log.yaml",
+      "native_log_sha256": "973a54f2bd7bdb4e07a050ffd886979e2a53c94af96171a7d22f156b23515f38",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 17,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout17__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "54d45ac7186c32e907babc115e049289f4e6034370f9eca68f923544821332a9",
+      "native_log": "native_results/simplerenv_long/relay7e/layout17/episode_log.yaml",
+      "native_log_sha256": "40d8c39649bc4e8ff8d749dace69a32ffad7001724a682597498943f16cc79b4",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 17,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 225,
+      "video": "videos/simplerenv_long__split3__layout17__Gemini4-Neon__SUCCESS__225steps.mp4",
+      "video_sha256": "3c079fde98d4a97edb323344dd0f756910e3909d6633f6a0d8f5a5c743ece8d9",
+      "native_log": "native_results/simplerenv_long/split3/layout17/episode_log.yaml",
+      "native_log_sha256": "6951e9cba3cc0bfc23b35622998f0b0fb1bbf43a83201801e77e41c80428c02e",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 18,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout18__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "edf151b59581718ba1ac0f6345a1024028106433ef123cee1bc445c6d38d6d27",
+      "native_log": "native_results/simplerenv_long/relay7e/layout18/episode_log.yaml",
+      "native_log_sha256": "ee2a4195ff7e37a5829d359e43959131a84c9df485d1116da530f346845afd01",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 18,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 210,
+      "video": "videos/simplerenv_long__split3__layout18__Gemini4-Neon__SUCCESS__210steps.mp4",
+      "video_sha256": "f1b5c25eee4aa1f0b5e2c0430b0d60466a3c38fae2cce27a600ea986fa127aa7",
+      "native_log": "native_results/simplerenv_long/split3/layout18/episode_log.yaml",
+      "native_log_sha256": "1fc6ed432f7be953c175024e47965686dc897d28cb11b8303e178df92e2755c8",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 19,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout19__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "1c426fd43302f95d89ec33162490e67ba06f39121d48ab0f16743ad680962da2",
+      "native_log": "native_results/simplerenv_long/relay7e/layout19/episode_log.yaml",
+      "native_log_sha256": "e2914d37a039da1cb666d7953201f9a0b375532cc577dc573d062f3d2935dd09",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 19,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 169,
+      "video": "videos/simplerenv_long__split3__layout19__Gemini4-Neon__SUCCESS__169steps.mp4",
+      "video_sha256": "10970133f7cbc13f25ec0157de9aa313c4b1a233ff42410a3143b9a114910e36",
+      "native_log": "native_results/simplerenv_long/split3/layout19/episode_log.yaml",
+      "native_log_sha256": "a042bc6da09f791c1a819b0d01dfa085fc0489e69ce8beb66bbe1ad172b449cd",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 20,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout20__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "c26008891ca862ec17e2a11af0458a43acc8c84c4eabca386a2df88bbd979d31",
+      "native_log": "native_results/simplerenv_long/relay7e/layout20/episode_log.yaml",
+      "native_log_sha256": "0b1c8a2d8e90c13fbedbe9037c6829919e28e21389e4545fd73d9b4bb552b8f2",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 20,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout20__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "ca9b1737d212c07ee967c75161c16688c87ac60e5f5e6c25f3e1a1e035166c98",
+      "native_log": "native_results/simplerenv_long/split3/layout20/episode_log.yaml",
+      "native_log_sha256": "7479ecf4f4ff8ebbf4b915110fd13ec1c0323708fdadd1f9e1db788ed0735261",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 21,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout21__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "221108d46e921daef9a93e7984b0258e394954642309019afe02962e2f60463c",
+      "native_log": "native_results/simplerenv_long/relay7e/layout21/episode_log.yaml",
+      "native_log_sha256": "407552b67221b7f1c56a2bceec18eaadd0b8a70f3a10b195068a8f17e0f2fca5",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 21,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 169,
+      "video": "videos/simplerenv_long__split3__layout21__Gemini4-Neon__SUCCESS__169steps.mp4",
+      "video_sha256": "62e954db7f777144ec8cb01f6a240631837fad3b237ca616941ab8e0dd0b44c5",
+      "native_log": "native_results/simplerenv_long/split3/layout21/episode_log.yaml",
+      "native_log_sha256": "0bb9e1a74b16d82b14d9b50dc1d853b307f1819e0f7c75d43cec0d55ccc982f8",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 22,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout22__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "bc692d6fe6d2d35d58f7de5dd6b86d89a07b8d46f60f3b1700246413d879585b",
+      "native_log": "native_results/simplerenv_long/relay7e/layout22/episode_log.yaml",
+      "native_log_sha256": "5d29f912c37d92b711c797de36072789eef2c659ff4fe023c82ae9abe8664980",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 22,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout22__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "7f958d48edfe645ec482b5f936ac797ceef63b3af219127ff6fac2a37283221f",
+      "native_log": "native_results/simplerenv_long/split3/layout22/episode_log.yaml",
+      "native_log_sha256": "a960490ccde7e9e05685ddabec0fba2c6d3e6365420a01e68272b65073c158b9",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "relay7e",
+      "episode": 23,
+      "success": true,
+      "subgoals_done": 7,
+      "subgoals": 7,
+      "steps": 401,
+      "video": "videos/simplerenv_long__relay7e__layout23__Gemini4-Neon__SUCCESS__401steps.mp4",
+      "video_sha256": "24b8e6f43afd071eff41775b2db9cab4a8480136a77c9ef3854a92dd16febb98",
+      "native_log": "native_results/simplerenv_long/relay7e/layout23/episode_log.yaml",
+      "native_log_sha256": "84fc8268ab3e2979a0890aebc9be953a3348428755121097195ca80b4f329384",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "carrot",
+          "blue towel",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "blue towel",
+          "on"
+        ],
+        [
+          "eggplant",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ],
+        [
+          "carrot",
+          "plate",
+          "on"
+        ]
+      ]
+    },
+    {
+      "suite": "simplerenv_long",
+      "task": "split3",
+      "episode": 23,
+      "success": true,
+      "subgoals_done": 3,
+      "subgoals": 3,
+      "steps": 186,
+      "video": "videos/simplerenv_long__split3__layout23__Gemini4-Neon__SUCCESS__186steps.mp4",
+      "video_sha256": "bc9cbaf0fd2bc6465e5ba07b88a32659706e787b960b699df9f5ac3c778a0f79",
+      "native_log": "native_results/simplerenv_long/split3/layout23/episode_log.yaml",
+      "native_log_sha256": "1166b36c57241683b5fb100220714a66e975ea060fd741ecea42024bbd40a85d",
+      "derived_goal_objects": [
+        [
+          "carrot",
+          "plate",
+          "on"
+        ],
+        [
+          "spoon",
+          "plate",
+          "on"
+        ],
+        [
+          "eggplant",
+          "blue towel",
+          "on"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Episode extraction
+
+Original native logs and episode metadata are preserved in `native_results/`, and the main-camera recording of each episode is published in `videos/`. Some nonprivileged native logs omit `goal_objects`. A separate offline extraction view reconstructs these labels from the public subtask descriptions. In comp_route_10, the two oranges described as distinct objects receive distinct labels; repeated legs of the same object keep their shared identity. The official `package` command reads that view; every resulting row is checked against the original native outcome, step count and ordered subgoal trace. No success label, step count, goal trace or original log is rewritten. The reconstructed identities are listed in `episode_manifest.json`.

@@ -1,0 +1,84 @@
+{
+  "suites": {
+    "simplerenv_long": {
+      "v": 100.0,
+      "pm": 7.4
+    },
+    "robotarena_long": {
+      "v": 81.2,
+      "pm": 16.6
+    },
+    "robolab_long": {
+      "v": 46.9,
+      "pm": 16.7
+    }
+  },
+  "progress": {
+    "simplerenv_long": 100.0,
+    "robotarena_long": 88.5,
+    "robolab_long": 63.6,
+    "mean": 84.0
+  },
+  "episodes": 112,
+  "tasks": 10,
+  "horizon": {
+    "simplerenv_long": {
+      "7 subgoals": 100.0,
+      "3 subgoals": 100.0
+    },
+    "robotarena_long": {
+      "1 subgoal": 100.0,
+      "6 subgoals": 25.0,
+      "3 subgoals": 100.0,
+      "2 subgoals": 100.0
+    },
+    "robolab_long": {
+      "4 subgoals": 25.0,
+      "6 subgoals": 50.0,
+      "10 subgoals": 25.0,
+      "2 subgoals": 87.5
+    }
+  },
+  "horizon_progress": {
+    "simplerenv_long": {
+      "7 subgoals": 100.0,
+      "3 subgoals": 100.0
+    },
+    "robotarena_long": {
+      "1 subgoal": 100.0,
+      "6 subgoals": 77.1,
+      "3 subgoals": 100.0,
+      "2 subgoals": 100.0
+    },
+    "robolab_long": {
+      "4 subgoals": 53.1,
+      "6 subgoals": 68.8,
+      "10 subgoals": 58.8,
+      "2 subgoals": 93.8
+    }
+  },
+  "category": {
+    "simplerenv_long": {
+      "Relay": 100.0,
+      "Split destination": 100.0
+    },
+    "robotarena_long": {
+      "Single destination": 75.0,
+      "Split destination": 100.0
+    },
+    "robolab_long": {
+      "Ordered": 25.0,
+      "Relay": 50.0,
+      "Split destination": 25.0,
+      "Transfer": 87.5
+    }
+  },
+  "mean": {
+    "v": 76.0,
+    "pm": 7.3
+  },
+  "pooled": {
+    "v": 79.5,
+    "pm": 8.4
+  }
+}

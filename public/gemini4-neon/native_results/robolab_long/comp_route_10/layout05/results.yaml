@@ -1,0 +1,14 @@
+franka:
+  CompRoute10Task:
+    any_goal: 1/1
+    goal_progress: 10/10
+    goal_progress_best: 10/10
+    goal_regression: 0/10
+    grasp_churn: 12/10
+    instruction_churn: 1/10
+    order_violation: 0/1
+    recovery_rate: 1/1
+    steps_per_goal: 4594/10
+    success: 1/1
+    success_steps: 4594/1
+    success_terminal: 1/1

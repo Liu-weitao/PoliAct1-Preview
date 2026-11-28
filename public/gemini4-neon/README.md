@@ -1,0 +1,7 @@
+# PoliAct1-Preview LADDER-Lite results
+
+PoliAct1-Preview with Gemini4-Neon records 89 complete task successes out of 112 episodes. Under LADDER’s official three-suite equal-weight aggregation, task success is 76.0% and ordered subgoal completion is 84.0%. The system uses the hosted model service identified as gemini-4-neon-high.
+
+See [TASK_SCORES.md](TASK_SCORES.md) and [EPISODE_INDEX.md](EPISODE_INDEX.md). There is one complete main-camera episode recording per episode in `videos/`, encoded as H.264/AVC MP4 (yuv420p) with faststart for playback compatibility. The original resolution, frame count, frame rate and presentation timeline are preserved; there is no trimming or speed change. Native logs, metrics and episode metadata are copied without modification into `native_results/`. All ordinary terminal failures are included.
+
+PoliAct1-Preview is a general-purpose framework. The call interface of PoliAct1 is fully public: by default it uses the configuration with qwen3.8-max as the base model, and users can also configure their own base-model API to try out different base models, with the framework delivering consistently top-tier performance under mainstream foundation-model base configurations. The public results URL is the `public/gemini4-neon/` directory of this repository. The previous results with qwen3.8-max as the base model are in [`public/qwen3.8-max/`](../qwen3.8-max/README.md).
