@@ -11,7 +11,7 @@ export POLIACT1_PREVIEW_ACCESS_FILE="$(realpath ../poliact1-access.json)"
 python3 verify_cli.py
 ```
 
-Use client commit [`47908c3`](https://github.com/Liu-weitao/PoliAct1-Preview/commit/47908c307b152e7e5c4d67794a0359a365d6d7b6).
+Use client commit [`c7f648a`](https://github.com/Liu-weitao/PoliAct1-Preview/commit/c7f648a52a1e774eb4914274ace69f57268db1f6).
 
 LADDER entry point: `poliact1_preview_agent.py:PoliAct1PreviewAgent`
 
