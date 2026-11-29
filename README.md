@@ -8,7 +8,7 @@ The current documented evaluation configuration targets LADDER-Lite (10 tasks, 1
 |---|---|
 | Recommended API | https://uat-open.qj-robots.com/ladder |
 | Direct-IP fallback | https://115.190.169.226:18443 |
-| Agent entry point | `your_client.py:YourClass` |
+| Agent entry point | `poliact1_preview_agent.py:PoliAct1PreviewAgent` |
 | Default model | Qwen3.8-Max |
 | Custom base model | Optional `model_override` on `POST /v1/sessions` |
 | Evaluation scope | LADDER-Lite: 10 tasks, 112 episodes |
@@ -40,15 +40,15 @@ Prepare the official LADDER environments and assets at commit `d645441a716595cce
 From the client directory, record the absolute agent path:
 
 ```bash
-export POLIACT1_CLIENT="$(pwd)/your_client.py"
+export POLIACT1_CLIENT="$(pwd)/poliact1_preview_agent.py"
 ```
 
 Then run these commands from your LADDER checkout, keeping the access-file variable exported:
 
 ```bash
-scripts/eval.sh --suite robolab_long --task lite --agent "$POLIACT1_CLIENT:YourClass" --name poliact1_preview --episodes 8 --output out/poliact1-preview
-scripts/eval.sh --suite robotarena_long --task lite --agent "$POLIACT1_CLIENT:YourClass" --name poliact1_preview --output out/poliact1-preview
-scripts/eval.sh --suite simplerenv_long --task lite --agent "$POLIACT1_CLIENT:YourClass" --name poliact1_preview --episodes 24 --output out/poliact1-preview
+scripts/eval.sh --suite robolab_long --task lite --agent "$POLIACT1_CLIENT:PoliAct1PreviewAgent" --name poliact1_preview --episodes 8 --output out/poliact1-preview
+scripts/eval.sh --suite robotarena_long --task lite --agent "$POLIACT1_CLIENT:PoliAct1PreviewAgent" --name poliact1_preview --output out/poliact1-preview
+scripts/eval.sh --suite simplerenv_long --task lite --agent "$POLIACT1_CLIENT:PoliAct1PreviewAgent" --name poliact1_preview --episodes 24 --output out/poliact1-preview
 ```
 
 The three suites contain 32, 32 and 48 episodes. The agent implements `run(arm)`, handles both native end-effector and joint actions, and closes its session when the episode ends.

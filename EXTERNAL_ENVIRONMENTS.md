@@ -1,7 +1,7 @@
 # Connect an environment
 
 Use the existing API key and `https://uat-open.qj-robots.com/ladder`.
-For LADDER, keep the `your_client.py:YourClass` entry point.
+For LADDER, keep the `poliact1_preview_agent.py:PoliAct1PreviewAgent` entry point.
 
 For another environment, implement `adapter.observe()` and
 `adapter.execute(eef_pose, gripper)`. Reset the environment, then call:
